@@ -4,4 +4,4 @@ Hello! I'm Kacey La, and I've been programming since the start of high school. T
 
 You can check out by Github [here](https://github.com/DoubleTrio)! This is activitely updated with my latest projects and contributions.
 
-Last Updated: **Janurary 10th, 2026**
+Last Updated: **September 15th, 2026**

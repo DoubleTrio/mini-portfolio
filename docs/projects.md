@@ -1,7 +1,3 @@
-<!-- Applicants may include a link to a portfolio demonstrating software development competence such as a github page, gitlab, bitbucket, etc. Applicants may also include a link to a portfolio of visual works presented in digital media files.
-
-If any portfolio work was created as a group project, clearly describe your individual contribution. For all portfolio work, include project descriptions that explain the problem, approach, technologies utilized, and outcome. If any work was generated with AI tools (text to code, image to image, text to image, etc.), please be sure to include the tools and techniques used in the project description. -->
-
 # Projects
 ## Pokemon Mystery Dungeon Origins / RogueEssence
 **Note:** PMDO (Pokemon Mystery Dungeon Origins) and RogueEssence are two separate but related projects. PMDO is a fan-made game based on the Mystery Dungeon series, while RogueEssence is the **C#** game engine that PMDO is built on top of.
@@ -56,7 +52,7 @@ allowfullscreen></iframe>
 
 ### Ongoing Engine Work
 
-I'm currently working on revamping the entire for the PMDO/RogueEssence editor to be the more user-friendly and intuitive with the latest version of Avalonia. I've working on for many months now and it's still a work in progress, but I'm extremely proud of the progress I've made so far!  Below is a sneak peek of the new editor UI versus the old one. The new editor uses a tab system for the editors versus the old one that creates a new window for each editor. This was a bit unmanageable when working with multiple editors at once, especially when subeditors of editors were added. The deepest editor I encounter was around 10 windows deep, and so having a tab system and tree view navigation makes it much easier for modders to work more effectively and keep it up to date with modern UI standards. You can see the ongoing PR [here](https://github.com/RogueCollab/RogueEssence/pull/148).
+I'm currently working on revamping the entire for the PMDO/RogueEssence editor to be the more user-friendly and intuitive with the latest version of Avalonia. The new editor uses a tab system for the editors versus the old one that creates a new window for each editor with the help of `C#` reflection magic. This was a bit unmanageable when working with multiple editors at once because an editor could open at least 5 windows and then multiply by the different possible editors, it would become very unmanageable quickly if you didn't close any of the windows while you were working. And so having a tab system and tree view navigation makes it much easier for modders to work more effectively while also keeping it up to date with modern UI standards. You can see the ongoing PR [here](https://github.com/RogueCollab/RogueEssence/pull/148) and it is almost done!
 
 <div style="display:flex; align-items:center; gap:16px;">
   <img src="images/pmdo_new_editor.png" width="550">
@@ -68,16 +64,22 @@ I'm currently working on revamping the entire for the PMDO/RogueEssence editor t
 
 - Dark mode support (**finished!**)
 - Tab search and switching (**finished!**)
-- Editor localization for different languages (currently strings are hardcoded in English)
-- Lots of UX improvements and quality of life features
-
+- Lots of UX improvements and quality of life features (**finished!**)
+- Editor localization for different languages (**ongoing!**)
 
 
 ### Game Development Work
 
-- I'm also currently designing a new dungeon called **Emberfrost Depths** right now, which revolves the idea of choosing your powerups as you progress the dungeon. You can select between 3 enchantments and reroll each of them once. Below is a preview of the enchantment selection screen.
+- I'm also currently designing a new dungeon called **The Terrasphere** right now, which revolves the idea of choosing your enchantments as you progress the dungeon. You can select between 3 enchantments and reroll each of them once. Below is a preview of the enchantment selection screen.
 
 <img src="images/pmdoEnchantments.png" width="300">
+
+Some of the fun enchantments I created include:
+  - At the start of each floor, any non-held items are randomized (except food, loots, shards, and treasures)
+  - For each Psychic-type in the party, draw a card and apply a random effect at the start of each floor
+  - Each Ghost-ype in the party summons a doll that mirrors a weaker version of itself and targets enemies
+
+Although the enchantment/modifers are exactly new, I think they haven't been applied to the *Mystery Dungeon* series so it awesome seeing the reactions of some people! 
 
 
 ## Blender
@@ -97,15 +99,14 @@ You can see the
 </video>
 
 
-
 And it's a tiny drop among the other amazing VSE features added in the [release notes](https://developer.blender.org/docs/release_notes/5.0/sequencer/)
 
-## Visualization of  
 
-## REU 2024 
+
+<!-- ## REU 2024 
 This will be updated once we finish the paper!
 
-## CS
+## CS -->
 
 ## Phazed
 
@@ -118,30 +119,31 @@ In a team of 4, my group created the game **Phazed** for our final project in ga
 
 - Implementing most of the mechanics (box gravity, character movement, teleporters, keys, gravity switcher, and pause button)
 - Creating and editing the Phazed trailer (I had some help gathering footage from my group!)
-- My group was responsible for gathering assets, creating the level selector, and creating the 25+ levels in the demo
+<!-- - My group was responsible for gathering assets, creating the level selector, and creating the 25+ levels in the demo -->
 
 
-## Bowhead Whales
 
 ## Visualizing Lucas's Hamiltonian Paths in The Flip Graph
 
-This project was started during my sophomore year as a final project for my Data Structures class with Prof. Christopher Tralie and another student named Jose Arbelos, where our group re-examined a 1987 paper by Joan Lucas's which proved the existence of Hamiltonian paths in the flip graph of triangulations of convex polygons through her 
+This project was started during my sophomore year as a final project for my Data Structures class with Prof. Christopher Tralie and another student named Jose Arbelos, where our group re-examined a 1987 [paper by Joan Lucas](https://www.cs.princeton.edu/techreports/1986/021.pdf) which proved the existence of Hamiltonian paths in the flip graph of triangulations of convex polygons through her what Lucas defines as a "codeword" and "stack". We implemented a simplifed version of her algorithm to visualize the Hamiltonian path. This would become a submission for the Symposium on Computational Geometry (SoCG) media submission. You can check out the [paper](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2024.90), the [visualization](https://associahedron.github.io/viz/) of the algorithm, and also the [video](https://www.youtube.com/watch?v=9WsISXfgwRg). The main things that I did were... 
 
- and implemented a simplifed version of her algorithm to visualize Hamiltonian paths in the flip graph of triangulations of convex polygons.
+- Create the animation for the first half of the video using [3Blue1Brown's Manim Library](https://www.manim.community/), an animation library for math.
 
+<img src="images/polygonToCodeWord.png" width="200">
 
-You can check 
-- Developing the majority
-https://associahedron.github.io/viz/
-- 
+- Created all the visualization for the website with the exception of the stack visual. 
 
- and continued into my junior year as part of a submission for the Symposium on Computational Geometry (SoCG) media submission. For our project, 
+<img src="images/vizweb.png" width="200">
 
 
+## Hawktoons and Bloc
+A [Flutter app](https://github.com/DoubleTrio/hawktoons) where people can view a daily political cartoon (this was inspired by my former AP US History teacher) 
+
+- Implemented connection to Firebase, so you could upload a political cartoon and it would update the app live
+- End-to-end tests and 100% test coverage
+- Implemented with the help of [Bloc](https://github.com/felangel/bloc), a state-management library which I contributed tests to
+
+<img src="images/history.png" width="200">
 
 
 
-This project was done in collaboration with Dr. Sarah Crown and Lucas De Silva at the University of Minnesota Duluth. The goal of this project was to create a visualization of Hamiltonian paths in the flip graph of triangulations of convex polygons. A flip graph is a graph where each vertex represents a triangulation of a convex polygon, and an edge connects two vertices if one triangulation can be obtained from the other by flipping a single diagonal. A Hamiltonian path is a path that visits each vertex exactly once.
-https://www.youtube.com/watch?v=9WsISXfgwRg
-
-## Hawktoons
